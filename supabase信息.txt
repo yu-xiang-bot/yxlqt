@@ -1,0 +1,4 @@
+
+SUPABASE_URL=https://ajdozkwaiyysdbmegrsc.supabase.co
+SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFqZG96a3dhaXl5c2RibWVncnNjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA1MDkwOTIsImV4cCI6MjA3NjA4NTA5Mn0.WvS5VLByx5jI91SbJSFT4iTwl3UzBqcoTamPUhdnLvQ
+        
